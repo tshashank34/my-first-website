@@ -1,0 +1,11 @@
+# IDE and editor folders
+.vs/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules (if you add npm packages later)
+node_modules/
